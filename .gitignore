@@ -1,0 +1,13 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Bytecode
+__pycache__/
+*.py[cod]
+
+# Environment/IDE
+.env
+*.sqlite3
+.DS_Store
+
